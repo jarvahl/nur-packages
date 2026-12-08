@@ -20,4 +20,10 @@
   overlays = import ./overlays; # nixpkgs overlays
 
   lightpanda = pkgs.callPackage ./pkgs/lightpanda { };
+  pi-core-skill-tool = pkgs.callPackage ./pkgs/pi-core-skill-tool { };
+  pi-diff-review = pkgs.callPackage ./pkgs/pi-diff-review { };
+  pi-ponytail = pkgs.callPackage ./pkgs/pi-ponytail { };
+  pi-self-compact = pkgs.callPackage ./pkgs/pi-self-compact { };
+  pi-session = pkgs.callPackage ./pkgs/pi-session { };
+  pi-web-access = pkgs.callPackage ./pkgs/pi-web-access { };
 }
